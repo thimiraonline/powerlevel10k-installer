@@ -1,0 +1,39 @@
+{
+  "name": "powerlevel10k-installer",
+  "version": "1.0.0",
+  "description": "One-command installer and setup for the Powerlevel10k zsh theme on macOS and Linux",
+  "bin": {
+    "powerlevel10k-installer": "install-p10k.sh"
+  },
+  "files": [
+    "install-p10k.sh",
+    "p10k.zsh",
+    "README.md",
+    "LICENSE"
+  ],
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "keywords": [
+    "powerlevel10k",
+    "p10k",
+    "zsh",
+    "zsh-theme",
+    "prompt",
+    "installer",
+    "macos",
+    "linux",
+    "terminal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thimiraonline/powerlevel10k-installer.git"
+  },
+  "homepage": "https://github.com/thimiraonline/powerlevel10k-installer#readme",
+  "bugs": {
+    "url": "https://github.com/thimiraonline/powerlevel10k-installer/issues"
+  },
+  "author": "thimiraonline",
+  "license": "MIT"
+}
